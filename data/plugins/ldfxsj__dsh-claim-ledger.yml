@@ -1,0 +1,6 @@
+url: https://github.com/ldfxsj/dsh-claim-ledger
+name: ldfxsj/dsh-claim-ledger
+category: agi
+description:
+  en: "Audits each turn's completion claims against tool output from the same session, and shows the results as a claim ledger badge above the composer."
+  zh: '把每个回合的完成性断言与同会话的工具输出核对，并在输入框上方给出可展开的断言台账徽章。'
